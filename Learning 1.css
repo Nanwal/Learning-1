@@ -1,0 +1,112 @@
+body {
+    background-color: rgb(216, 243, 248);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    gap: 10px;
+    background-color: rgb(42, 107, 107); 
+    color: orangered;
+ 
+}
+
+.about {
+    height: 50vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 0px;
+    padding-left: 0px;
+    /* background-color: blueviolet; */
+
+}
+
+.div {
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    padding-right: 10%;
+    width: 45vw;
+    /* background-color: aquamarine; */
+}
+
+img {
+    padding-top: 20%;
+    margin-left: 10px;
+    border-radius: 50%; 
+    width: 150px;
+    height: 220px;
+
+}
+
+.form {
+    margin-top: 10%;
+    /* background-color: aquamarine; */
+    color: black;
+    align-items: center;
+}
+
+.flex {
+    
+    /* width: 40%;
+    height: 20vh;
+    background-color: aqua; */
+}
+
+.flex ul {
+    width: 40%;
+    height: 20vh;
+    background-color: bisque;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+
+
+
+}
+
+.flex ul li {
+    background-color: rgb(167, 95, 7);
+    list-style-type: none;
+    justify-items: center;
+    align-items: center;
+    color: black;
+    border: dotted;
+    border-color: rgb(3, 64, 60);
+    border-width: 5px;
+    border-radius: 8px;
+    padding: 5%;
+    margin: 10px;
+}
+
+.grid {
+    width: 40%;
+    height: 30vh;
+    background-color: bisque;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+}
+
+ .grid li {
+    background-color: rgb(167, 95, 7);
+    list-style-type: none;
+    justify-items: center;
+    align-items: center;
+    color: black;
+    border: dotted;
+    border-color: rgb(3, 64, 60);
+    border-width: 5px;
+    border-radius: 8px;
+    padding: 5%;
+    margin: 10px;
+} 
+footer{
+     color: orangered;
+    display: flex;
+    align-items: center;  
+    gap: 10px;
+   background-color: rgb(42, 107, 107); 
+}
